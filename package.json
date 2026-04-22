@@ -1,0 +1,42 @@
+{
+  "name": "parsectx",
+  "version": "1.0.1",
+  "description": "Intelligent context engine for LLMs — token-aware packing, dependency graphs, and relevance scoring",
+  "author": "Sagnick Das",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imnick48/parsectx.git"
+  },
+  "homepage": "https://github.com/imnick48/parsectx#readme",
+  "bugs": {
+    "url": "https://github.com/imnick48/parsectx/issues"
+  },
+  "keywords": [
+    "codebase",
+    "snapshot",
+    "cli",
+    "diff",
+    "search",
+    "flatten",
+    "llm",
+    "context-window",
+    "token-budget",
+    "dependency-graph",
+    "rag",
+    "ai-coding"
+  ],
+  "type": "module",
+  "bin": {
+    "parsectx": "./index.js"
+  },
+  "files": [
+    "commands",
+    "lib",
+    "index.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
